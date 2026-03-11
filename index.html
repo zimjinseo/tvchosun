@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 TV CHOSUN Forum | SUPPORTER KIM JIN SEO</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    
+    <style>
+        :root {
+            --tv-red: #E20010;
+            --tv-navy: #0F172A;
+            --bg-gray: #F1F5F9;
+            --text-main: #1E293B;
+        }
+
+        body { 
+            margin: 0; font-family: "Pretendard", sans-serif; 
+            background: var(--bg-gray); color: var(--text-main); 
+            line-height: 1.7; word-break: keep-all; 
+        }
+
+        /* Top Navigation */
+        nav { 
+            position: fixed; top: 0; width: 100%; height: 60px; 
+            background: #fff; z-index: 1000; border-bottom: 3px solid var(--tv-red);
+            display: flex; align-items: center;
+        }
+        .nav-inner { 
+            max-width: 1100px; margin: 0 auto; width: 90%; 
+            display: flex; justify-content: space-between; 
+            font-size: 14px; font-weight: 800; letter-spacing: -0.5px;
+        }
+
+        /* Hero Section */
+        .hero { 
+            padding: 160px 20px 80px; text-align: center; 
+            background: #fff;
+        }
+        .hero .tag { 
+            display: inline-block; background: var(--tv-red); color: #fff;
+            padding: 4px 12px; font-size: 12px; font-weight: 700; margin-bottom: 20px;
+        }
+        .hero h1 { 
+            font-size: clamp(26px, 5vw, 42px); font-weight: 900; line-height: 1.3; 
+            margin: 0 0 25px; color: #000; letter-spacing: -1.5px;
+        }
+        .hero h1 span { color: var(--tv-red); }
+        .hero p { 
+            font-size: 19px; color: #475569; max-width: 800px; margin: 0 auto; 
+            font-weight: 500;
+        }
+
+        /* Archive Cards (Blog & Journal) */
+        .archive-grid {
+            max-width: 1100px; margin: -50px auto 60px; padding: 0 20px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;
+        }
+        .archive-card {
+            background: #fff; border: 1px solid #e2e8f0; padding: 35px; text-decoration: none;
+            color: inherit; transition: all 0.3s; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+            display: flex; flex-direction: column; justify-content: space-between;
+        }
+        .archive-card:hover { transform: translateY(-10px); border-color: var(--tv-red); }
+        .archive-card .label { color: var(--tv-red); font-size: 12px; font-weight: 800; margin-bottom: 15px; display: block; }
+        .archive-card h2 { margin: 0 0 10px; font-size: 22px; font-weight: 900; color: #000; }
+        .archive-card p { margin: 0; font-size: 15px; color: #64748b; }
+
+        /* Ticker */
+        .ticker { background: var(--tv-navy); color: #fff; padding: 15px 0; overflow: hidden; }
+        .ticker-move { display: flex; width: fit-content; animation: ticker-move 60s linear infinite; }
+        .ticker-item { white-space: nowrap; padding-right: 60px; font-weight: 600; font-size: 15px; }
+        @keyframes ticker-move { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* Container */
+        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+        .section-title { 
+            font-size: 24px; font-weight: 900; color: #000; margin-bottom: 40px;
+            display: flex; align-items: center; gap: 15px;
+        }
+        .section-title::after { content: ""; flex: 1; height: 2px; background: #e2e8f0; }
+
+        /* Video Grid (6 items) */
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .video-item { background: #fff; border: 1px solid #e2e8f0; transition: 0.3s; }
+        .video-item:hover { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); }
+        .video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; }
+        .video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+        .video-text { padding: 20px; }
+        .video-text h4 { margin: 0 0 8px; font-size: 18px; font-weight: 800; }
+        .video-text p { margin: 0; font-size: 14px; color: #64748b; }
+
+        footer { 
+            background: #fff; border-top: 1px solid #e2e8f0; padding: 80px 20px; text-align: center;
+        }
+        .footer-logo { font-size: 22px; font-weight: 900; color: var(--tv-red); margin-bottom: 10px; }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 32px; } .archive-grid { margin-top: 20px; } }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-inner">
+        <div>2026 TV CHOSUN 국제포럼 서포터즈</div>
+        <div style="color: var(--tv-red);">KIM JIN SEO</div>
+    </div>
+</nav>
+
+<header class="hero">
+    <span class="tag">#콘텐츠_제작 #서포터즈_김진서</span>
+    <h1>포럼의 가치를 <span>콘텐츠</span>로 잇고<br>아젠다의 확산을 <span>글과 영상</span>으로 증명합니다.</h1>
+    <p>언론인의 시선으로 국제포럼의 품격을 알리는 서포터즈가 되겠습니다.</p>
+</header>
+
+<section class="archive-grid">
+    <a href="http://www.cukjournal.com/news/articleList.html?sc_area=I&sc_word=rlawlstj0225" target="_blank" class="archive-card" style="border-top: 5px solid var(--tv-red);">
+        <span class="label">JOURNALISM ARCHIVE</span>
+        <h2>가톨릭대학보 기사 리스트</h2>
+        <p>문화부장으로서 사회·문화 이슈를 분석하고 대중에게 전달한 텍스트 콘텐츠의 힘입니다.</p>
+    </a>
+    <a href="https://blog.naver.com/zim_zip_" target="_blank" class="archive-card">
+        <span class="label">DIGITAL NOTEBOOK</span>
+        <h2>짐짐의 기록 저장소 (Blog)</h2>
+        <p>활동의 과정을 기록하고, 포럼의 인사이트를 가장 트렌디하게 공유할 채널입니다.</p>
+    </a>
+</section>
+
+<div class="ticker">
+    <div class="ticker-move">
+        <div class="ticker-item">가톨릭대학보 문화부장</div>
+        <div class="ticker-item">매일경제 대학생 서포터즈 17기</div>
+        <div class="ticker-item">KPSFF 파롤러 8기 콘텐츠 기획</div>
+        <div class="ticker-item">경기 MICE AI 홍보 서포터즈</div>
+        <div class="ticker-item">성북청춘불패영화제 현장 기획</div>
+        <div class="ticker-item">가톨릭대학보 문화부장</div>
+        <div class="ticker-item">매일경제 대학생 서포터즈 17기</div>
+        <div class="ticker-item">KPSFF 파롤러 8기 콘텐츠 기획</div>
+        <div class="ticker-item">경기 MICE AI 홍보 서포터즈</div>
+        <div class="ticker-item">성북청춘불패영화제 현장 기획</div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="section-title">Visual Supporter Log (6)</div>
+    <div class="video-grid">
+        <div class="video-item">
+            <div class="video-wrap"><iframe src="https://www.youtube.com/embed/HM991g_jAiY" allowfullscreen></iframe></div>
+            <div class="video-text">
+                <h4>경기 MICE AI 홍보</h4>
+                <p>컨퍼런스의 가치를 AI 기술로 풀어낸 뉴미디어 홍보 콘텐츠</p>
+            </div>
+        </div>
+        <div class="video-item">
+            <div class="video-wrap"><iframe src="https://www.youtube.com/embed/Y_qEw3clQgM" allowfullscreen></iframe></div>
+            <div class="video-text">
+                <h4>다큐멘터리 '식구'</h4>
+                <p>사회적 메시지를 담아내는 집요한 관찰력과 제작 역량</p>
+            </div>
+        </div>
+        <div class="video-item">
+            <div class="video-wrap"><iframe src="https://www.youtube.com/embed/3OqksXxnC3Q" allowfullscreen></iframe></div>
+            <div class="video-text">
+                <h4>CDZ 인터뷰 콘텐츠</h4>
+                <p>출연자의 메시지를 효과적으로 추출하는 인터뷰 및 구성 능력</p>
+            </div>
+        </div>
+        <div class="video-item">
+            <div class="video-wrap"><iframe src="https://www.youtube.com/embed/wZRUrFTIlL4" allowfullscreen></iframe></div>
+            <div class="video-text">
+                <h4>AI MV 'For Us'</h4>
+                <p>신기술 미디어를 활용한 크리에이티브 홍보 실험</p>
+            </div>
+        </div>
+        <div class="video-item">
+            <div class="video-wrap"><iframe src="https://www.youtube.com/embed/XNdBSVgg2b8" allowfullscreen></iframe></div>
+            <div class="video-text">
+                <h4>미드나잇 크리스마스</h4>
+                <p>대중의 시선을 사로잡는 기획과 연출 역량</p>
+            </div>
+        </div>
+        <div class="video-item">
+            <div class="video-wrap"><iframe src="https://www.youtube.com/embed/hZXebANY6fw" allowfullscreen></iframe></div>
+            <div class="video-text">
+                <h4>단편 '물이 차오르면'</h4>
+                <p>깊이 있는 서술을 통해 몰입을 끌어내는 영상 언어</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-logo">SUPPORTER KIM JIN SEO</div>
+    <p style="font-size: 14px; color: #64748b; margin-bottom: 20px;">TV CHOSUN 국제포럼의 핵심 가치를 세계로 전달할 준비된 서포터즈입니다.</p>
+    <p style="font-size: 13px; color: #94a3b8;">rlalwlstj0225@naver.com | @zim_zip_</p>
+</footer>
+
+</body>
+</html>
+</html>
